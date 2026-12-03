@@ -5,7 +5,8 @@ import "./Checkout.css";
 import QRCode from "qrcode";
 function Checkout() {
     const navigate = useNavigate();
-
+    // Temporarily hide Cashback messages
+    const SHOW_CASHBACK_MESSAGES = false;
     // ======================================================
     // CART
     // ======================================================
@@ -1299,8 +1300,7 @@ localStorage.setItem(
             {/* ==================================================
     CASHBACK INFORMATION
 ================================================== */}
-
-{cashbackCategory && (
+{SHOW_CASHBACK_MESSAGES && cashbackCategory && (
 
     <p>
         {cashbackCategory}

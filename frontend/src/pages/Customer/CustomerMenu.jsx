@@ -1263,6 +1263,119 @@ return (
                 </button>
 
             ))}
+
+{/* BIG COLORFUL COMBO / DISCOUNT BANNER */}
+
+{combos.length > 0 && (
+    <div
+        style={{
+            width: "100%",
+            boxSizing: "border-box",
+            marginBottom: "28px",
+            padding: "clamp(24px, 5vw, 42px) clamp(16px, 4vw, 32px)",
+            borderRadius: "24px",
+            border: "3px solid #f59e0b",
+            background:
+                "linear-gradient(135deg, #fff7cc 0%, #fed7aa 28%, #fbcfe8 58%, #ddd6fe 100%)",
+            boxShadow: "0 10px 30px rgba(124, 45, 18, 0.22)",
+            textAlign: "center"
+        }}
+    >
+        {/* BRAND HEADING */}
+
+        <div
+            style={{
+                color: "#7e22ce",
+                fontSize: "clamp(16px, 3vw, 24px)",
+                fontWeight: "900",
+                letterSpacing: "2px",
+                marginBottom: "16px"
+            }}
+        >
+            🔥 DOKAAN SATHI MEGA DEALS 🔥
+        </div>
+
+        {/* BIG DISCOUNT TEXT */}
+
+        <div
+            style={{
+                display: "block",
+                width: "100%",
+                maxWidth: "900px",
+                boxSizing: "border-box",
+                margin: "0 auto 20px",
+                padding: "clamp(16px, 4vw, 28px)",
+                borderRadius: "20px",
+                background:
+                    "linear-gradient(90deg, #dc2626, #ea580c, #db2777)",
+                color: "#ffffff",
+                fontSize: "clamp(30px, 7vw, 58px)",
+                fontWeight: "900",
+                lineHeight: "1.15",
+                textShadow: "2px 3px 5px rgba(0,0,0,0.25)",
+                boxShadow: "0 8px 18px rgba(220, 38, 38, 0.25)"
+            }}
+        >
+            UP TO 80% OFF!
+        </div>
+
+        {/* COMBO HEADING */}
+
+        <div
+            style={{
+                color: "#9a3412",
+                fontSize: "clamp(24px, 4vw, 34px)",
+                fontWeight: "900",
+                marginBottom: "12px"
+            }}
+        >
+            🎉 BIG DISCOUNT DHAMAKA 🎉
+        </div>
+
+        {/* OFFER MESSAGE */}
+
+        <div
+            style={{
+                color: "#7f1d1d",
+                fontSize: "clamp(17px, 3vw, 23px)",
+                fontWeight: "800",
+                lineHeight: "1.6",
+                marginBottom: "10px"
+            }}
+        >
+            Big Discounts. Delicious Food.
+        </div>
+
+        <div
+            style={{
+                color: "#6b21a8",
+                fontSize: "clamp(15px, 2.5vw, 20px)",
+                fontWeight: "700",
+                lineHeight: "1.6"
+            }}
+        >
+            Order your favourite food and enjoy exciting
+            discounts on selected menu items and combo offers!
+        </div>
+
+        {/* OFFER TERMS */}
+
+        <div
+            style={{
+                color: "#78350f",
+                fontSize: "clamp(12px, 2vw, 15px)",
+                fontWeight: "600",
+                lineHeight: "1.5",
+                marginTop: "18px"
+            }}
+        >
+            *Discounts apply only to eligible items.
+            Please check the displayed price and offer details
+            before ordering. Terms and conditions apply.
+        </div>
+    </div>
+)}
+
 {/* COMBO SECTION */}
 
 {combos.length > 0 && (
@@ -1324,7 +1437,7 @@ return (
                 lineHeight: "1.6"
             }}
         >
-            Big Discounts. Exciting Cashback. Unbeatable Combos!
+            Big Discounts. Unbeatable Combos!
         </div>
 
         <div
@@ -1344,7 +1457,7 @@ return (
                 marginTop: "10px"
             }}
         >
-            *Up to 40 to 80% off and cashback apply only to eligible offers. Terms and conditions apply.
+            *Up to 40 to 80% off . Terms and conditions apply.
         </div>
     </div>
 )}
@@ -1433,7 +1546,6 @@ return (
                 gap: "20px"
             }}
         >
-
             {menu
                 .filter(item => {
 
