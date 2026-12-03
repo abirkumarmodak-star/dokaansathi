@@ -28,6 +28,82 @@ const [combos, setCombos] = useState([]);
 
     const [error, setError] = useState("");
 
+{/* DOKAAN SATHI MEGA DEALS ANNOUNCEMENT */}
+
+<div
+    style={{
+        width: "100%",
+        boxSizing: "border-box",
+        marginBottom: "14px",
+        padding: "18px 16px",
+        borderRadius: "16px",
+        border: "2px solid #f59e0b",
+        background:
+            "linear-gradient(135deg, #fff7cc, #fed7aa, #fbcfe8)",
+        textAlign: "center",
+        boxShadow: "0 5px 16px rgba(0,0,0,0.12)"
+    }}
+>
+    <div
+        style={{
+            fontSize: "clamp(18px, 4vw, 25px)",
+            fontWeight: "900",
+            color: "#c2410c",
+            marginBottom: "10px"
+        }}
+    >
+        🎉 DOKAAN SATHI MEGA DEALS 🎉
+    </div>
+
+    <div
+        style={{
+            fontSize: "clamp(16px, 3.5vw, 22px)",
+            fontWeight: "900",
+            color: "#dc2626",
+            marginBottom: "10px"
+        }}
+    >
+        UP TO 40%–80% OFF ON SELECTED ITEMS!
+    </div>
+
+    <div
+        style={{
+            fontSize: "15px",
+            fontWeight: "800",
+            color: "#7e22ce",
+            marginBottom: "10px"
+        }}
+    >
+        Cashback feature is temporarily paused.
+    </div>
+
+    <div
+        style={{
+            fontSize: "14px",
+            fontWeight: "600",
+            color: "#7c2d12",
+            lineHeight: "1.6",
+            marginBottom: "10px"
+        }}
+    >
+        Order your favourite food and enjoy exciting
+        discounts on selected menu items and combo offers!
+    </div>
+
+    <div
+        style={{
+            fontSize: "12px",
+            color: "#78350f",
+            lineHeight: "1.5",
+            fontStyle: "italic"
+        }}
+    >
+        *Discounts apply only to eligible items. Please
+        check the displayed menu price and offer details
+        before ordering. Terms and conditions apply.
+    </div>
+</div>
+
     // ======================================================
     // SEARCH
     // ======================================================

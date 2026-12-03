@@ -1309,7 +1309,7 @@ localStorage.setItem(
 )}
 
 
-{nextCashbackTarget !== null && (
+{SHOW_CASHBACK_MESSAGES && nextCashbackTarget !== null && (
 
     <p>
         Add ₹
