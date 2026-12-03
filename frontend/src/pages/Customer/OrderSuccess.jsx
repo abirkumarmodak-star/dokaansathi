@@ -48,21 +48,7 @@ function OrderSuccess() {
             </h3>
 
 
-            {/* ==================================================
-                CASHBACK
-            ================================================== */}
 
-         {cashbackAmount > 0 && (
-
-    <h3>
-
-        💰 Now you are able to get ₹{cashbackAmount} cashback+discount!
-
-Total benefit=₹{cashbackAmount}
-
-    </h3>
-
-)}
 
 
             <button

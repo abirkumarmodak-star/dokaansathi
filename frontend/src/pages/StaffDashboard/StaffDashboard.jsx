@@ -3307,53 +3307,7 @@ const logout = () => {
 
                                 </p>
 
-{/* ==================================
-    CASHBACK TO GIVE
-================================== */}
 
-{
-    isDeliveryBoy &&
-    Number(order.cashback_amount || 0) > 0 &&
-    order.cashback_status !== "Paid" &&
-    (
-
-        <div
-            style={{
-                marginTop: "15px",
-                padding: "15px",
-                background: "#e8f5e9",
-                borderRadius: "10px",
-                border: "1px solid #81c784"
-            }}
-        >
-
-            <h3>
-                💰 Cashback to Give
-            </h3>
-
-            <p>
-
-                <strong>
-                    Customer Cashback:
-                </strong>{" "}
-
-                ₹
-                {Number(
-                    order.cashback_amount || 0
-                ).toFixed(2)}
-
-            </p>
-
-            <p>
-                Delivery complete করার পরে
-                customer-কে এই cashback amount
-                cash হিসেবে দিতে হবে।
-            </p>
-
-        </div>
-
-    )
-}
 
                                 {/* ==================================================
                                     COD SECTION
@@ -3414,10 +3368,7 @@ const logout = () => {
                                             </p>
 
 
-                                            <p>
-                                                Customer-এর কাছ থেকে cash নেওয়ার পরে
-                                                এই amount Shop Owner-কে payment করতে হবে।
-                                            </p>
+                                            
 
 
                                             <div>
